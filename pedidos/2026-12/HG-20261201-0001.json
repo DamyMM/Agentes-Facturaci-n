@@ -8,8 +8,38 @@
   "referencia": "22455-26 / TRHU7624820",
   "servicios": "retiro y devolución de contenedor, extras",
   "motivo_unidad": "devolución de contenedor = servicio de camión (Transporte)",
-  "estado": "en_proceso",
-  "resultado": null,
+  "estado": "borrador_creado",
+  "resultado": {
+    "resumen": "Borrador ARS 850.000 por retiro y devolución de TRHU7624820; demora y desvío pendientes de factura del transportista.",
+    "factura": {
+      "id": 503,
+      "nombre": "BORRADOR",
+      "moneda": "ARS",
+      "total": 850000,
+      "link": "http://odoo-simulado.local/odoo/account.move/503"
+    },
+    "lineas": [
+      {
+        "concepto": "Retiro y devolución de contenedor TRHU7624820 (AMBA)",
+        "cantidad": 1,
+        "precio": 850000,
+        "tipo": "servicio"
+      }
+    ],
+    "evidencia": [
+      "chx_seguimiento BaseDatos fila 2: retiro 17/11, entrega 18/11, devolución 19/11 (interchange Exolgan 19/11 09:26)",
+      "chx_seguimiento Factura2026 fila 2 y Odoo id 501: compra FA-A 00012-00003456 Transportes del Sur, neto 600.000 (flete)",
+      "tarifarios_clientes fila 2: Denver retiro y devolución ARS 850.000"
+    ],
+    "plazo": "Transporte: servicio ejecutado con evidencia (devolución 19/11). Plazo formal no calculable: instructivo de Transporte pendiente de localizar.",
+    "pendientes": [
+      {
+        "que": "Demora (1 día, tarifa ARS 60.000) y desvío (tarifa ARS 45.000)",
+        "falta": "factura o soporte del transportista por esos extras",
+        "responsable": "Kiara Marquez"
+      }
+    ]
+  },
   "historial": [
     {
       "hora": "2026-12-01T13:10:25+00:00",
@@ -20,6 +50,11 @@
       "hora": "2026-12-01T13:10:50+00:00",
       "agente": "Agente Transporte",
       "accion": "tomado"
+    },
+    {
+      "hora": "2026-12-01T13:12:07+00:00",
+      "agente": "Agente Transporte",
+      "accion": "cerrado: borrador_creado"
     }
   ]
 }

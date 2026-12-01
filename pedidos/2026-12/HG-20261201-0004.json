@@ -8,8 +8,25 @@
   "referencia": "FWD-1102",
   "servicios": "camión",
   "motivo_unidad": "operación de varias unidades: el camión lo vende Transporte; despacho y flete van en pedidos aparte (Despacho y Forwarder)",
-  "estado": "en_proceso",
-  "resultado": null,
+  "estado": "pendiente",
+  "resultado": {
+    "resumen": "No se encontró la operación FWD-1102 de Blend en Transporte: no hay evidencia de servicio de camión ni tarifa. No se creó nada.",
+    "factura": null,
+    "lineas": [],
+    "evidencia": [
+      "chx_seguimiento BaseDatos y Factura2026: sin coincidencias para FWD-1102 (las filas de Blend son CHX16-26, venta de Forwarder)",
+      "Odoo account.move ref FWD-1102: sin resultados",
+      "tarifarios_clientes: Blend sólo tiene tarifas de Forwarder"
+    ],
+    "plazo": "No calculable: no hay servicio ejecutado con evidencia.",
+    "pendientes": [
+      {
+        "que": "Camión de FWD-1102",
+        "falta": "evidencia de ejecución (carpeta, contenedor, fechas reales), compra del transportista y tarifa de Transporte para Blend",
+        "responsable": "Luis Marquez"
+      }
+    ]
+  },
   "historial": [
     {
       "hora": "2026-12-01T13:10:25+00:00",
@@ -20,6 +37,11 @@
       "hora": "2026-12-01T13:10:50+00:00",
       "agente": "Agente Transporte",
       "accion": "tomado"
+    },
+    {
+      "hora": "2026-12-01T13:12:07+00:00",
+      "agente": "Agente Transporte",
+      "accion": "cerrado: pendiente"
     }
   ]
 }

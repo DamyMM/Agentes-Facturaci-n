@@ -247,6 +247,28 @@
       ],
       "amount_untaxed": 2800,
       "amount_total": 2800
+    },
+    {
+      "move_type": "out_invoice",
+      "company_id": 2,
+      "partner_id": 10,
+      "currency_id": 1,
+      "ref": "22455-26 TRHU7624820",
+      "invoice_origin": "22455-26 TRHU7624820",
+      "narration": "BORRADOR generado por agente de facturación (transporte). Requiere revisión de Administración.\n\nPedido HG-20261201-0001. Servicio ejecutado con evidencia: devolución 19/11 con interchange Exolgan. Precio del tarifario Denver vigente desde 01/10/2026. PENDIENTE: demora (1 día, tarifa ARS 60.000/día) y desvío (tarifa ARS 45.000/evento) anunciados por el transportista; la factura del proveedor FA-A 00012-00003456 (neto 600.000) es sólo flete. Falta factura o soporte del transportista por esos extras (responsable: Kiara Marquez). Plazo formal de Transporte: instructivo pendiente de localizar, no calculable.\n\nEvidencia por línea:\n- Retiro y devolución de contenedor TRHU7624820 (AMBA), carpeta 22455-26: chx_seguimiento BaseDatos fila 2: retiro 17/11, entrega 18/11, devolución 19/11 (interchange Exolgan 19/11 09:26); compra FA-A 00012-00003456 Transportes del Sur (Odoo id 501); tarifarios_clientes fila 2: Denver retiro y devolución ARS 850.000",
+      "journal_id": 301,
+      "id": 503,
+      "name": "/",
+      "state": "draft",
+      "lineas": [
+        {
+          "name": "Retiro y devolución de contenedor TRHU7624820 (AMBA), carpeta 22455-26 [servicio]",
+          "quantity": 1,
+          "price_unit": 850000
+        }
+      ],
+      "amount_untaxed": 850000,
+      "amount_total": 850000
     }
   ],
   "project.project": [],
