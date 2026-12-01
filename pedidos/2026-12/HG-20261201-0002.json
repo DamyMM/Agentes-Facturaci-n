@@ -8,8 +8,31 @@
   "referencia": "FWD-1102",
   "servicios": "despacho",
   "motivo_unidad": "operación de varias unidades: el despacho lo vende Despacho; flete y camión van en pedidos aparte (Forwarder y Transporte)",
-  "estado": "en_proceso",
-  "resultado": null,
+  "estado": "pendiente",
+  "resultado": {
+    "resumen": "No se encontró la operación de despacho de Blend (FWD-1102): no hay carpeta, liberación ni tarifa de honorarios de despacho. No se creó borrador.",
+    "factura": null,
+    "lineas": [],
+    "evidencia": [
+      "despacho_operaciones: sin coincidencias para FWD-1102, 1102 ni Blend (consulta 01/12/2026)",
+      "transferencias: sin pagos ni gastos por cuenta y orden para FWD-1102 ni Blend (consulta 01/12/2026)",
+      "tarifarios_clientes filas 8-10: Blend SRL sólo tiene tarifas de forwarder; no hay honorarios de despacho",
+      "Odoo account.move: sin facturas con ref FWD-1102 ni Blend; res.partner id 12 Blend SRL existe"
+    ],
+    "plazo": "Despacho: 48 h corridas desde la liberación. No calculable: no hay liberación documentada.",
+    "pendientes": [
+      {
+        "que": "Carpeta de despacho de la FWD-1102",
+        "falta": "número de carpeta/destinación y fecha de liberación documentada (Odoo/DUX/MOA)",
+        "responsable": "Despacho (sin responsable informado)"
+      },
+      {
+        "que": "Honorarios de despacho de Blend SRL",
+        "falta": "tarifa o cotización de despacho para el cliente",
+        "responsable": "Comercial (sin responsable informado)"
+      }
+    ]
+  },
   "historial": [
     {
       "hora": "2026-12-01T13:10:25+00:00",
@@ -20,6 +43,11 @@
       "hora": "2026-12-01T13:10:54+00:00",
       "agente": "Agente Despacho",
       "accion": "tomado"
+    },
+    {
+      "hora": "2026-12-01T13:11:17+00:00",
+      "agente": "Agente Despacho",
+      "accion": "cerrado: pendiente"
     }
   ]
 }
