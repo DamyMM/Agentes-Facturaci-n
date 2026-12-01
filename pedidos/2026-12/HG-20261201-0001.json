@@ -8,7 +8,7 @@
   "referencia": "22455-26 / TRHU7624820",
   "servicios": "retiro y devolución de contenedor, extras",
   "motivo_unidad": "devolución de contenedor = servicio de camión (Transporte)",
-  "estado": "borrador_creado",
+  "estado": "informado",
   "resultado": {
     "resumen": "Borrador ARS 850.000 por retiro y devolución de TRHU7624820; demora y desvío pendientes de factura del transportista.",
     "factura": {
@@ -55,6 +55,11 @@
       "hora": "2026-12-01T13:12:07+00:00",
       "agente": "Agente Transporte",
       "accion": "cerrado: borrador_creado"
+    },
+    {
+      "hora": "2026-12-01T13:26:40+00:00",
+      "agente": "Agente Control",
+      "accion": "informado en el resumen"
     }
   ]
 }

@@ -8,7 +8,7 @@
   "referencia": "FWD-1102",
   "servicios": "camión",
   "motivo_unidad": "operación de varias unidades: el camión lo vende Transporte; despacho y flete van en pedidos aparte (Despacho y Forwarder)",
-  "estado": "pendiente",
+  "estado": "informado",
   "resultado": {
     "resumen": "No se encontró la operación FWD-1102 de Blend en Transporte: no hay evidencia de servicio de camión ni tarifa. No se creó nada.",
     "factura": null,
@@ -42,6 +42,11 @@
       "hora": "2026-12-01T13:12:07+00:00",
       "agente": "Agente Transporte",
       "accion": "cerrado: pendiente"
+    },
+    {
+      "hora": "2026-12-01T13:26:40+00:00",
+      "agente": "Agente Control",
+      "accion": "informado en el resumen"
     }
   ]
 }

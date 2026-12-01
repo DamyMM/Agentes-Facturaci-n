@@ -8,7 +8,7 @@
   "referencia": "FWD-1102",
   "servicios": "flete",
   "motivo_unidad": "operación de varias unidades: el flete lo vende Forwarder; despacho y camión van en pedidos aparte (Despacho y Transporte)",
-  "estado": "borrador_creado",
+  "estado": "informado",
   "resultado": {
     "resumen": "Borrador USD 2.800 por flete marítimo FCL 1x40' de la FWD-1102 (Blend SRL). Despacho y camión no son de Forwarder (pedidos aparte). Facturado fuera de plazo (límite 23/11).",
     "factura": {
@@ -60,6 +60,11 @@
       "hora": "2026-12-01T13:11:49+00:00",
       "agente": "Agente Forwarder",
       "accion": "cerrado: borrador_creado"
+    },
+    {
+      "hora": "2026-12-01T13:26:40+00:00",
+      "agente": "Agente Control",
+      "accion": "informado en el resumen"
     }
   ]
 }

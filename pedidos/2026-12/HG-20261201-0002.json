@@ -8,7 +8,7 @@
   "referencia": "FWD-1102",
   "servicios": "despacho",
   "motivo_unidad": "operación de varias unidades: el despacho lo vende Despacho; flete y camión van en pedidos aparte (Forwarder y Transporte)",
-  "estado": "pendiente",
+  "estado": "informado",
   "resultado": {
     "resumen": "No se encontró la operación de despacho de Blend (FWD-1102): no hay carpeta, liberación ni tarifa de honorarios de despacho. No se creó borrador.",
     "factura": null,
@@ -48,6 +48,11 @@
       "hora": "2026-12-01T13:11:17+00:00",
       "agente": "Agente Despacho",
       "accion": "cerrado: pendiente"
+    },
+    {
+      "hora": "2026-12-01T13:26:40+00:00",
+      "agente": "Agente Control",
+      "accion": "informado en el resumen"
     }
   ]
 }
