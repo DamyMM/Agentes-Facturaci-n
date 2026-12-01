@@ -8,13 +8,18 @@
   "referencia": "FWD-1102",
   "servicios": "camión",
   "motivo_unidad": "operación de varias unidades: el camión lo vende Transporte; despacho y flete van en pedidos aparte (Despacho y Forwarder)",
-  "estado": "derivado",
+  "estado": "en_proceso",
   "resultado": null,
   "historial": [
     {
       "hora": "2026-12-01T13:10:25+00:00",
       "agente": "Agente Recepción",
       "accion": "derivado a Agente Transporte"
+    },
+    {
+      "hora": "2026-12-01T13:10:50+00:00",
+      "agente": "Agente Transporte",
+      "accion": "tomado"
     }
   ]
 }

@@ -8,13 +8,18 @@
   "referencia": "22455-26 / TRHU7624820",
   "servicios": "retiro y devolución de contenedor, extras",
   "motivo_unidad": "devolución de contenedor = servicio de camión (Transporte)",
-  "estado": "derivado",
+  "estado": "en_proceso",
   "resultado": null,
   "historial": [
     {
       "hora": "2026-12-01T13:10:25+00:00",
       "agente": "Agente Recepción",
       "accion": "derivado a Agente Transporte"
+    },
+    {
+      "hora": "2026-12-01T13:10:50+00:00",
+      "agente": "Agente Transporte",
+      "accion": "tomado"
     }
   ]
 }
