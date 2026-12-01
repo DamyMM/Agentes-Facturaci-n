@@ -225,6 +225,28 @@
       "currency_id": 1,
       "amount_total": 726000.0,
       "invoice_date": "2026-11-19"
+    },
+    {
+      "move_type": "out_invoice",
+      "company_id": 3,
+      "partner_id": 12,
+      "currency_id": 2,
+      "ref": "FWD-1102",
+      "invoice_origin": "FWD-1102",
+      "narration": "BORRADOR generado por agente de facturación (forwarder). Requiere revisión de Administración.\n\nPedido HG-20261201-0003 (sólo flete; despacho y camión van en pedidos aparte de Despacho y Transporte). La reemisión del BL del 05/11 por corrección de consignatario no es un servicio nuevo. Plazo IMPO: 5 días corridos antes del ETA. ETA anterior 25/11 (límite 20/11); el cambio a ETA 28/11 se informó el 12/11, así que el límite vigente era el 23/11/2026: se factura fuera de plazo. Pendiente: confirmar si corresponden gastos en origen (handling, BL) USD 180 según tarifario fila 9; no se incluyeron porque el pedido sólo pide el flete y no consta si la cotización los incluye. Sin compra del proveedor (naviera) encontrada para cruzar costo.\n\nEvidencia por línea:\n- Flete marítimo FCL 1x40' Shanghai-Buenos Aires (IMPO, BL MSCU1234567): forwarder_operaciones fila 2: FWD-1102, COT-FWD-0457 aceptada 20/10/2026, BL MSCU1234567 emitido 02/11/2026; tarifarios_clientes fila 8: Blend SRL flete FCL 40' USD 2.800 por contenedor (vigente 15/10/2026)",
+      "journal_id": 302,
+      "id": 502,
+      "name": "/",
+      "state": "draft",
+      "lineas": [
+        {
+          "name": "Flete marítimo FCL 1x40' Shanghai-Buenos Aires (IMPO, BL MSCU1234567) [servicio]",
+          "quantity": 1,
+          "price_unit": 2800
+        }
+      ],
+      "amount_untaxed": 2800,
+      "amount_total": 2800
     }
   ],
   "project.project": [],

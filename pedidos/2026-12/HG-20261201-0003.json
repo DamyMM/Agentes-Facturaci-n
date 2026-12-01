@@ -8,8 +8,43 @@
   "referencia": "FWD-1102",
   "servicios": "flete",
   "motivo_unidad": "operación de varias unidades: el flete lo vende Forwarder; despacho y camión van en pedidos aparte (Despacho y Transporte)",
-  "estado": "en_proceso",
-  "resultado": null,
+  "estado": "borrador_creado",
+  "resultado": {
+    "resumen": "Borrador USD 2.800 por flete marítimo FCL 1x40' de la FWD-1102 (Blend SRL). Despacho y camión no son de Forwarder (pedidos aparte). Facturado fuera de plazo (límite 23/11).",
+    "factura": {
+      "id": 502,
+      "nombre": "BORRADOR",
+      "moneda": "USD",
+      "total": 2800,
+      "link": "http://odoo-simulado.local/odoo/account.move/502"
+    },
+    "lineas": [
+      {
+        "concepto": "Flete marítimo FCL 40' Shanghai-Buenos Aires",
+        "cantidad": 1,
+        "precio": 2800,
+        "tipo": "servicio"
+      }
+    ],
+    "evidencia": [
+      "forwarder_operaciones fila 2: FWD-1102 IMPO, COT-FWD-0457 aceptada 20/10/2026, BL MSCU1234567 emitido 02/11/2026 (reemisión 05/11 por corrección, no es servicio nuevo)",
+      "tarifarios_clientes fila 8: Blend SRL flete FCL 40' USD 2.800 por contenedor, vigente 15/10/2026",
+      "Odoo: sin facturas previas con ref FWD-1102 ni para Blend SRL (consulta 01/12/2026)"
+    ],
+    "plazo": "Forwarder IMPO: 5 días corridos antes del ETA. ETA anterior 25/11 (límite 20/11); cambio a ETA 28/11 informado el 12/11, antes del límite original, así que el límite vigente era 23/11/2026. Se factura el 01/12/2026: fuera de plazo.",
+    "pendientes": [
+      {
+        "que": "Gastos en origen (handling, BL) USD 180 por embarque",
+        "falta": "confirmar si la COT-FWD-0457 los incluye y si se pidieron facturar",
+        "responsable": "no consta"
+      },
+      {
+        "que": "Cruce de costo",
+        "falta": "factura de compra de la naviera en Odoo (no se encontró)",
+        "responsable": "no consta"
+      }
+    ]
+  },
   "historial": [
     {
       "hora": "2026-12-01T13:10:25+00:00",
@@ -20,6 +55,11 @@
       "hora": "2026-12-01T13:10:59+00:00",
       "agente": "Agente Forwarder",
       "accion": "tomado"
+    },
+    {
+      "hora": "2026-12-01T13:11:49+00:00",
+      "agente": "Agente Forwarder",
+      "accion": "cerrado: borrador_creado"
     }
   ]
 }
