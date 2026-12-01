@@ -1,0 +1,20 @@
+{
+  "id": "HG-20261201-0004",
+  "creado": "2026-12-01T13:10:25+00:00",
+  "origen": "bandeja: caso-13.txt",
+  "solicitud": "Facturar la operación de Blend: despacho, flete y camión de la FWD-1102.",
+  "unidad": "transporte",
+  "cliente": "Blend",
+  "referencia": "FWD-1102",
+  "servicios": "camión",
+  "motivo_unidad": "operación de varias unidades: el camión lo vende Transporte; despacho y flete van en pedidos aparte (Despacho y Forwarder)",
+  "estado": "derivado",
+  "resultado": null,
+  "historial": [
+    {
+      "hora": "2026-12-01T13:10:25+00:00",
+      "agente": "Agente Recepción",
+      "accion": "derivado a Agente Transporte"
+    }
+  ]
+}

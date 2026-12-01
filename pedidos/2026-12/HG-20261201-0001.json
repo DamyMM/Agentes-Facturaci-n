@@ -1,0 +1,20 @@
+{
+  "id": "HG-20261201-0001",
+  "creado": "2026-12-01T13:10:25+00:00",
+  "origen": "bandeja: caso-01.txt",
+  "solicitud": "Facturar a Denver la devolución del contenedor TRHU7624820, carpeta 22455-26, con los extras que haya.",
+  "unidad": "transporte",
+  "cliente": "Denver",
+  "referencia": "22455-26 / TRHU7624820",
+  "servicios": "retiro y devolución de contenedor, extras",
+  "motivo_unidad": "devolución de contenedor = servicio de camión (Transporte)",
+  "estado": "derivado",
+  "resultado": null,
+  "historial": [
+    {
+      "hora": "2026-12-01T13:10:25+00:00",
+      "agente": "Agente Recepción",
+      "accion": "derivado a Agente Transporte"
+    }
+  ]
+}
